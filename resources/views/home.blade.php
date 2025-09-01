@@ -1,23 +1,34 @@
 @extends('layout')
 @section('content')
 
-<table border="0" style="width:800px;margn:50px">
-    <tr>
-        <td>
-            <img src="img/student.jpg" width="175" height="175">
-</td>
-<td>
-    <img src="img/teacher.png" width="175px" height="175px">
-</td> 
-</tr>
+<div style="display: flex; justify-content: center; margin-top: 50px;">
+    <table border="0" style="width:800px;">
+        <tr>
+            <td style="text-align: center;">
+                <a href="{{ route('students.index') }}">
+                    <img src="img/student.jpg" width="175" height="175" style="cursor:pointer;">
+                </a>
+            </td>
+            <td style="text-align: center;">
+                <a href="{{ route('teachers.index') }}">
+                    <img src="img/teacher.png" width="175" height="175" style="cursor:pointer;">
+                </a>    
+            </td> 
+        </tr>
+        <tr>
+            <td style="text-align: center;">
+            <a href="{{ route('Library.index') }}">
+                    <img src="img/library.png" width="175" height="175" style="cursor:pointer;">
+                </a>             </td>
 
-<tr>
-        <td>
-            <img src="img/library.png" width="175" height="175">
-</td>
-<td>
-    <img src="img/administrator.png" width="175px" height="175px">
-</td> 
-</tr>
-</table>
+
+            <td style="text-align: center;">
+            <a href="{{ route('Admin.index') }}">
+                    <img src="img/administrator.png" width="175" height="175" style="cursor:pointer;">
+                </a> 
+                        </td> 
+        </tr>
+    </table>
+</div>
+
 @endsection
